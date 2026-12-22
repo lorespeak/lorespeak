@@ -61,7 +61,7 @@ Przechwytuje ekran, rozpoznaje tekst (OCR) i w czasie rzeczywistym odtwarza dopa
 | ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white) | 10 / 11 | ✅ |
 | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) | Ubuntu, Fedora, Arch (w tym Wayland) | ✅ |
 | ![macOS](https://img.shields.io/badge/macOS-555555?style=flat-square&logo=apple&logoColor=white) | - | ❌ |
-| ![SteamOS](https://img.shields.io/badge/SteamOS-1b2838?style=flat-square&logo=steam&logoColor=white) | - | 🧪 testing |
+| ![SteamOS](https://img.shields.io/badge/SteamOS-1b2838?style=flat-square&logo=steam&logoColor=white) | - | ✅ |
 
 ---
 
@@ -69,10 +69,11 @@ Przechwytuje ekran, rozpoznaje tekst (OCR) i w czasie rzeczywistym odtwarza dopa
 
 | Osoba | Rola |
 |---|---|
-| **Mateusz (MowMiMazur) Mazur** | Frontend & Security Dev Lead |
-| **Kamil Pasek** | Backend & App Dev Lead |
-| **Bartosz (Hektor) Bujalski** | Community & Discord Lead |
-| **Dawid** (BuCik)  | Voice & Modding Lead |
+| **Mateusz (MowMiMazur) Mazur** | Frontend & Project Lead |
+| **Kamil (Wodzu) Pasek** | Backend & Application Lead |
+| **Dawid (BuCik)** | VoicePack Production Lead |
+| **Dagmara (xdagii) Szcześniak** | Communications & Partnerships Lead |
+| **Bartosz (Hektor) Bujalski** | User Support & VoicePack Assistant |
 
 ---
 
